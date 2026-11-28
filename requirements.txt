@@ -1,5 +1,5 @@
+streamlit
 tensorflow
-flask
 pillow
 numpy
 matplotlib
