@@ -1,0 +1,8 @@
+{
+  "selected_model": "ResNet50",
+  "image_size": 224,
+  "preprocessing": "resnet50",
+  "class_index_0": "Parasitized",
+  "class_index_1": "Uninfected",
+  "threshold": 0.5
+}
