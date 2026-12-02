@@ -45,6 +45,8 @@ The project uses a microscopic red blood cell image dataset containing two class
 | Parasitized | RBC images labelled as parasitized |
 | Uninfected | RBC images labelled as uninfected |
 
+Dataset Link : https://www.kaggle.com/datasets/iarunava/cell-images-for-detecting-malaria?utm_source=chatgpt.com
+
 The dataset is used to train and evaluate the classification models.
 
 ## Models Implemented
